@@ -4,7 +4,7 @@ model = YOLO("yolov8n.pt")
 
 # create detect.py
 model.train(
-    data="datasets/construction-ppe/data.yaml",
+    data="construction-ppe.yaml",
     epochs=20,
     imgsz=640
 )

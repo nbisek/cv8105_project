@@ -1,0 +1,6 @@
+id,name,helmet,vest,gloves,score_helmet,score_vest,score_gloves,img,lat,long,time
+1,Bob Smith,1,1,1,0.85,0.82,0.81,image24.jpg,43.636583,-79.418333,12:00 PM
+2,John Wells,0,1,1,null,0.92,0.68,image708.jpg,43.636656,-79.417989,4:00 PM
+3,Zain Mclean,0,1,0,null,0.88,null,image737.jpg,43.636308,-79.419150,5:00 PM
+4,Matthew Corbett,1,1,1,0.85,0.86,0.93,image787.jpg,43.637023,-79.416648,5:23 PM
+

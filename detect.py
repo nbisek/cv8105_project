@@ -4,7 +4,7 @@ model = YOLO("runs/detect/train/weights/best.pt")
 
 # create an output image with bounding boxes under runs/detect/predict/
 # TODO: update this with our picture wearing PPE
-results = model("datasets/construction-ppe/images/val/image9.jpg")
+results = model("../datasets/construction-ppe/images/case_study", save=True)
 
 # open window to show detections
 results[0].show()
@@ -28,3 +28,4 @@ for box in results[0].boxes:
 if persons > 0:
     compliance = ((persons - violations) / persons) * 100
     print(f"Compliance: {compliance:.1f}%")
+
