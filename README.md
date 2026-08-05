@@ -27,8 +27,7 @@ The model is trained using the Ultralytics Construction PPE Dataset and can anal
 - Python
 - YOLOv8 (Ultralytics)
 - PyTorch
-- OpenCV
-- (future dashboard)
+- Streamlit
 
 ## Dataset
 
@@ -148,18 +147,7 @@ Example output:
 Workers Detected: 12
 Hardhat Violations: 2
 Vest Violations: 1
-Compliance Rate: 75%
 ```
-
-## Future Enhancements
-
-- Real-time webcam monitoring
-- Live video analysis
-- Streamlit dashboard
-- Safety compliance reporting
-- Email/SMS alerts
-- Historical violation tracking
-- Site-level safety analytics
 
 ## Disclaimer
 
@@ -167,4 +155,4 @@ This project is a proof-of-concept prototype intended for CV8105 course.
 
 ## Author
 
-Negin Karbasi
+Group 3
