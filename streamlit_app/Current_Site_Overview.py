@@ -72,7 +72,9 @@ with col_2:
 
             selected_worker = employee_table.iloc[selected_index]
 
-            image_path = f'../runs/detect/predict/{selected_worker["img"]}'
+            BASE_DIR = Path(__file__).resolve().parent
+
+            image_path = BASE_DIR / "../runs/detect/predict" / selected_worker["img"]
             st.image(
                 image_path,
                 caption="Detected PPE Compliance",
