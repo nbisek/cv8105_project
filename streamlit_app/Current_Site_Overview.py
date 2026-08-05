@@ -2,9 +2,15 @@ import streamlit as st
 import pandas as pd
 import pydeck as pdk
 import os
+from pathlib import Path
+import pandas as pd
 
 # Import model results
-df_results = pd.read_csv("../compliance.csv")
+
+BASE_DIR = Path(__file__).resolve().parent
+
+df_results = pd.read_csv(BASE_DIR / "compliance.csv")
+# df_results = pd.read_csv("./compliance.csv")
 print(df_results)
 
 df_results["vest_emoji"] = df_results["vest"].apply(lambda x: "✅" if x == 1 else "❌")
