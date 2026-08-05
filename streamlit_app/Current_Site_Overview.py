@@ -4,7 +4,7 @@ import pydeck as pdk
 import os
 
 # Import model results
-df_results = pd.read_csv("./compliance.csv")
+df_results = pd.read_csv("../compliance.csv")
 print(df_results)
 
 df_results["vest_emoji"] = df_results["vest"].apply(lambda x: "✅" if x == 1 else "❌")
