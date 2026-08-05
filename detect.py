@@ -24,8 +24,3 @@ for box in results[0].boxes:
     if label in ["NO-Hardhat", "NO-Safety Vest"]:
         violations += 1
 
-# calculate compliance score
-if persons > 0:
-    compliance = ((persons - violations) / persons) * 100
-    print(f"Compliance: {compliance:.1f}%")
-
